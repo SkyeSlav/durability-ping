@@ -10,6 +10,6 @@ categories = ["utility"]
 homepage = "https://github.com/SkyeSlav/durability-ping"
 issues = "https://github.com/SkyeSlav/durability-ping/issues"
 
-# [[screenshots]]
-# path = "page/durability-ping.jpg"
-# caption = "The low-durability warning above the hotbar"
+[[screenshots]]
+path = "page/durability-ping.jpg"
+caption = "The low-durability warning above the hotbar"
