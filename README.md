@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/SkyeSlav/durability-ping/releases/latest"><img src="https://img.shields.io/github/v/release/SkyeSlav/durability-ping" alt="Latest release"></a>
-  <a href="https://github.com/SkyeSlav/durability-ping/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/SkyeSlav/durability-ping/release.yml" alt="Release build status"></a>
+  <a href="https://github.com/SkyeSlav/durability-ping/actions/workflows/sunrise-release.yml"><img src="https://img.shields.io/github/actions/workflow/status/SkyeSlav/durability-ping/sunrise-release.yml" alt="Release build status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/SkyeSlav/durability-ping" alt="License: MIT"></a>
   <a href="https://github.com/SkyeSlav/durability-ping/commits/main"><img src="https://img.shields.io/github/last-commit/SkyeSlav/durability-ping" alt="Last commit"></a>
 </p>
